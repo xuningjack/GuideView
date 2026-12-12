@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GuideView</string>
+    <string name="now_entry">立即体验</string>
+    <string name="login_title">登录</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="login_hint">引导已完成。同一版本再次打开会直接进入这里。</string>
+    <string name="guide_page_record">第 1 页，共 4 页。记录：文字、声音、影像，随时随地，随心而记</string>
+    <string name="guide_page_timeline">第 2 页，共 4 页。时间轴：记录人生中每个珍贵的第一次</string>
+    <string name="guide_page_share">第 3 页，共 4 页。分享：所有记录默认私密，直到您分享出去</string>
+    <string name="guide_page_channels">第 4 页，共 4 页。可以把记录分享到其他应用。点击立即体验进入登录</string>
+</resources>
